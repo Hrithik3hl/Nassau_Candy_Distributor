@@ -3,6 +3,7 @@ import numpy as np
 import streamlit as st
 import pickle
 import plotly.express as px
+from pathlib import Path
 
 # -------------------------------------------------------------
 # 1. Page Configuration
@@ -22,7 +23,8 @@ st.markdown("This dashboard monitors and analyzes systemic fulfillment latencies
 # -------------------------------------------------------------
 @st.cache_data
 def load_pickle_data():
-    data = pd.read_pickle(r"D:\Jupyter_notebooks\Unified Mentor Projects\Nassau Candy Distributor Analysis\clean_shipments.pkl")
+    pickle_path = Path(__file__).resolve().parent/'Data'/'clean_shipments.pkl'
+    data = pd.read_pickle(pickle_path)
     return data
 
 
