@@ -33,7 +33,7 @@ This repository contains a comprehensive supply chain analytics project evaluati
 
 * **Analytics & Prototyping:** Jupyter Notebook (`.ipynb`) for exploratory data analysis, statistical modeling, and figure generation.
 * **Application Development & Version Control:** PyCharm for building the Streamlit dashboard (`NassauCandyDistributor.py`) and managing local Git version control repositories.
-* **Core Libraries:** Pandas, NumPy, Scikit-Learn, Seaborn, Matplotlib, Plotly, Streamlit.
+* **Core Libraries:** Pandas = 1.35.0, NumPy = 2.2.2, Matplotlib = 3.9.0, Seaborn = 0.13.2, Plotly = 5.23.0, Streamlit = 1.35.0.
 
 ---
 
